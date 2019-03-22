@@ -2,9 +2,6 @@
 
 set -e
 
-echo "*** Building package"
-../../scripts/build-package.sh
-
 # shortcuts for files
 echo "*** Adjusting output"
 SRC=build/wasm.js
@@ -17,6 +14,3 @@ sed -i -e 's/return addHeapObject(require(varg0));/return addHeapObject(requires
 sed -i -e 's/const TextDecoder = require('\''util'\'')\.TextDecoder;/const { u8aToString } = require('\''@polkadot\/util'\'');/g' $SRC
 sed -i -e 's/let cachedTextDecoder = new /\/\/ let cachedTextDecoder = new /g' $SRC
 sed -i -e 's/cachedTextDecoder\.decode/u8aToString/g' $SRC
-
-echo "*** Testing package"
-../../scripts/test-package.sh
