@@ -5,10 +5,11 @@
 
 set -e
 
-echo "*** Cleaning packages"
+./scripts/clean-js.sh
+
+echo "*** Cleaning wasm"
 cd packages/wasm-crypto
 
-rm -rf build
 cargo clean
 
 cd ../..
