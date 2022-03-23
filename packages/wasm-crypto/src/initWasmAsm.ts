@@ -6,4 +6,8 @@ import { wasmBytes } from '@polkadot/wasm-crypto-wasm';
 
 import { setPromise } from './init';
 
-setPromise(wasmBytes, asmJsInit).catch(() => undefined);
+export function initWasm (): Promise<void> {
+  return setPromise(wasmBytes, asmJsInit, true);
+}
+
+initWasm().catch(() => undefined);
