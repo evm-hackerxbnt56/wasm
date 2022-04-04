@@ -1,8 +1,8 @@
 // Copyright 2019-2022 @polkadot/wasm-crypto-wasm authors & contributors
 // SPDX-License-Identifier: Apache-2.0
 
-exports.bytes = '';
+module.exports.bytes = '';
 
-exports.sizeCompressed = 0;
+module.exports.sizeCompressed = 0;
 
-exports.sizeUncompressed = 0;
+module.exports.sizeUncompressed = 0;
