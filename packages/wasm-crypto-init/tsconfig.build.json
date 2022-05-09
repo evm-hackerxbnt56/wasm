@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "..",
+    "outDir": "./build",
+    "rootDir": "./src"
+  },
+  "references": [
+    { "path": "../wasm-data-asmjs/tsconfig.build.json" },
+    { "path": "../wasm-data-wasm/tsconfig.build.json" }
+  ]
+}
